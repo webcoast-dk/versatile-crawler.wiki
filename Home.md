@@ -1,5 +1,5 @@
 # What is it?
-The extension `versatile_crawler` is not just another crawler extension for TYPO3 CMS. The goal was to create an extension that is easy to use and understand, so an integrator could easily setup the crawling of pages and records (e.g. news, events or products). On the other hand it should flexible and extendable when it comes to how queueing and indexing is handled.
+The extension `versatile_crawler` is not just another crawler extension for TYPO3 CMS. The goal was to create an extension, that is easy to use and understand, so an integrator could easily setup the crawling of pages and records (e.g. news, events or products). On the other hand, it should flexible and extendable, when it comes to how queueing and indexing is handled.
 
 # How does it work?
 The extension consists mainly of the `Queue task` and the `Process task`. The queue task adds items to the queue, based on the selected configurations. The process task processes the queue and triggers the crawling/indexing for each item.
